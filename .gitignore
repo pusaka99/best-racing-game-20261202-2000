@@ -1,0 +1,9 @@
+kit-dir/
+kit.tar.gz
+kit.json
+out/
+out2/
+node_modules/
+prompt-ndan.txt
+transcripts-racing.tar.gz
+muse-usage-racing.jsonl
